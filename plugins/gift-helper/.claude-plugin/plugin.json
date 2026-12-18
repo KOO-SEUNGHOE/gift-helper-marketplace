@@ -1,0 +1,10 @@
+{
+  "name": "gift-helper",
+  "version": "1.0.0",
+  "description": "🎁 기념일 선물 비서 — 카카오톡 선물하기(PlayMCP)로 후보를 찾고, 큐레이터 Agent가 3개를 골라 축하 메시지까지. 기념일 알림 훅 + 주문·결제 차단 훅 포함 (추천만, 구매는 절대 안 함)",
+  "author": { "name": "KOO-SEUNGHOE", "email": "rntmdghl1@gmail.com" },
+  "homepage": "https://github.com/KOO-SEUNGHOE/gift-helper-marketplace",
+  "repository": "https://github.com/KOO-SEUNGHOE/gift-helper-marketplace",
+  "license": "MIT",
+  "keywords": ["gift", "선물", "기념일", "kakao", "playmcp", "plugin"]
+}

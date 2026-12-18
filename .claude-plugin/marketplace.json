@@ -1,0 +1,14 @@
+{
+  "name": "gift-helper-marketplace",
+  "owner": { "name": "KOO-SEUNGHOE", "email": "rntmdghl1@gmail.com" },
+  "metadata": { "description": "🎁 기념일 선물 비서 플러그인 마켓플레이스", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "gift-helper",
+      "source": "./plugins/gift-helper",
+      "description": "카카오톡 선물하기(PlayMCP)로 선물 추천 · 기념일 알림 · 주문/결제 자동 차단",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

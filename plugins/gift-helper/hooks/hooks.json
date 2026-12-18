@@ -1,0 +1,21 @@
+{
+  "description": "기념일 알림(SessionStart) + 주문·결제 도구 차단(PreToolUse)",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/upcoming_dates.py\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/block_purchase.py\"", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}
